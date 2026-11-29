@@ -1,21 +1,21 @@
 {
-  "date_et": "2026-11-28",
+  "date_et": "2026-11-29",
   "events": [
     {
-      "id": "638cefeed67cdd691e1686e024981563",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "Oklahoma City Thunder",
-      "commence_time": "2026-11-29T01:10:00Z",
-      "favorite": "Oklahoma City Thunder",
-      "probability": 0.8148
+      "id": "5aeadcadff3284becae4c7279bd252ec",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "New Orleans Pelicans",
+      "commence_time": "2026-11-29T23:10:00Z",
+      "favorite": "Portland Trail Blazers",
+      "probability": 0.7858
     },
     {
-      "id": "c4b53c6aebbd7b81fd821526ad9503e8",
-      "home_team": "Houston Rockets",
-      "away_team": "Philadelphia 76ers",
-      "commence_time": "2026-11-29T01:40:00Z",
-      "favorite": "Houston Rockets",
-      "probability": 0.8046
+      "id": "99e180a053ac5458a110ad902fa0dd6e",
+      "home_team": "Sacramento Kings",
+      "away_team": "Minnesota Timberwolves",
+      "commence_time": "2026-11-30T02:10:00Z",
+      "favorite": "Minnesota Timberwolves",
+      "probability": 0.7287
     },
     {
       "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
@@ -23,7 +23,7 @@
       "away_team": "San Antonio Spurs",
       "commence_time": "2026-12-05T02:40:00Z",
       "favorite": "San Antonio Spurs",
-      "probability": 0.7366
+      "probability": 0.733
     }
   ]
 }
