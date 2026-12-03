@@ -1,61 +1,21 @@
 {
-  "date_et": "2026-12-02",
+  "date_et": "2026-12-03",
   "events": [
     {
-      "id": "3b94066b7b4f0aebb4edf86db90eedfe",
-      "home_team": "Detroit Pistons",
-      "away_team": "Memphis Grizzlies",
-      "commence_time": "2026-12-03T00:10:00Z",
-      "favorite": "Detroit Pistons",
-      "probability": 0.7006
+      "id": "8710b631f69438db26a552b01d05929e",
+      "home_team": "Miami Heat",
+      "away_team": "Washington Wizards",
+      "commence_time": "2026-12-04T00:40:00Z",
+      "favorite": "Miami Heat",
+      "probability": 0.7911
     },
     {
-      "id": "5facc89070f97fbf6de9a946d1560265",
-      "home_team": "Boston Celtics",
-      "away_team": "Charlotte Hornets",
-      "commence_time": "2026-12-03T00:40:00Z",
-      "favorite": "Boston Celtics",
-      "probability": 0.8231
-    },
-    {
-      "id": "08eea00093454e2dd82966653810392e",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Brooklyn Nets",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "favorite": "Oklahoma City Thunder",
-      "probability": 0.8241
-    },
-    {
-      "id": "f2b7cc0c36071ee24feaa580d5eb84d5",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "Los Angeles Lakers",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "favorite": "Los Angeles Lakers",
-      "probability": 0.7645
-    },
-    {
-      "id": "4e780cd917acc3de4a557ee4e415de25",
-      "home_team": "Milwaukee Bucks",
-      "away_team": "New York Knicks",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "favorite": "New York Knicks",
-      "probability": 0.7367
-    },
-    {
-      "id": "f25c768a00d5a173b1e5e22a7176427c",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Toronto Raptors",
-      "commence_time": "2026-12-03T01:10:00Z",
-      "favorite": "San Antonio Spurs",
-      "probability": 0.8292
-    },
-    {
-      "id": "be2d10da3652e53c2cbb8a42c29a9e3e",
-      "home_team": "Phoenix Suns",
-      "away_team": "Sacramento Kings",
-      "commence_time": "2026-12-03T02:10:00Z",
-      "favorite": "Phoenix Suns",
-      "probability": 0.7762
+      "id": "c2d0bca6e7481862bbe33b6af92850ed",
+      "home_team": "Portland Trail Blazers",
+      "away_team": "Utah Jazz",
+      "commence_time": "2026-12-04T03:10:00Z",
+      "favorite": "Portland Trail Blazers",
+      "probability": 0.7664
     },
     {
       "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
@@ -63,7 +23,7 @@
       "away_team": "San Antonio Spurs",
       "commence_time": "2026-12-05T02:40:00Z",
       "favorite": "San Antonio Spurs",
-      "probability": 0.7327
+      "probability": 0.7366
     }
   ]
 }
