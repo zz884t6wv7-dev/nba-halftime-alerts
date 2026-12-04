@@ -1,29 +1,13 @@
 {
-  "date_et": "2026-12-03",
+  "date_et": "2026-12-04",
   "events": [
-    {
-      "id": "8710b631f69438db26a552b01d05929e",
-      "home_team": "Miami Heat",
-      "away_team": "Washington Wizards",
-      "commence_time": "2026-12-04T00:40:00Z",
-      "favorite": "Miami Heat",
-      "probability": 0.7911
-    },
-    {
-      "id": "c2d0bca6e7481862bbe33b6af92850ed",
-      "home_team": "Portland Trail Blazers",
-      "away_team": "Utah Jazz",
-      "commence_time": "2026-12-04T03:10:00Z",
-      "favorite": "Portland Trail Blazers",
-      "probability": 0.7664
-    },
     {
       "id": "efc7c7c4a8de1f77ebb8ecd5d7282038",
       "home_team": "Dallas Mavericks",
       "away_team": "San Antonio Spurs",
       "commence_time": "2026-12-05T02:40:00Z",
       "favorite": "San Antonio Spurs",
-      "probability": 0.7366
+      "probability": 0.741
     }
   ]
 }
