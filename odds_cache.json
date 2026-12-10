@@ -1,4 +1,29 @@
 {
-  "date_et": "2026-12-09",
-  "events": []
+  "date_et": "2026-12-10",
+  "events": [
+    {
+      "id": "08522dc3db2b639b91f104d6bfb17fc4",
+      "home_team": "Orlando Magic",
+      "away_team": "Chicago Bulls",
+      "commence_time": "2026-12-11T00:10:00Z",
+      "favorite": "Orlando Magic",
+      "probability": 0.735
+    },
+    {
+      "id": "ab300cf206757206cdec046fb0c4c002",
+      "home_team": "Sacramento Kings",
+      "away_team": "Minnesota Timberwolves",
+      "commence_time": "2026-12-11T03:10:00Z",
+      "favorite": "Minnesota Timberwolves",
+      "probability": 0.7735
+    },
+    {
+      "id": "34ff61dda661c447d568b9cfa765c26d",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Houston Rockets",
+      "commence_time": "2026-12-11T03:40:00Z",
+      "favorite": "Houston Rockets",
+      "probability": 0.7668
+    }
+  ]
 }
