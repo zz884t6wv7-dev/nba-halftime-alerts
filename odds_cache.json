@@ -1,4 +1,13 @@
 {
-  "date_et": "2026-12-11",
-  "events": []
+  "date_et": "2026-12-12",
+  "events": [
+    {
+      "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
+      "home_team": "Memphis Grizzlies",
+      "away_team": "Milwaukee Bucks",
+      "commence_time": "2026-12-12T22:10:00Z",
+      "favorite": "Memphis Grizzlies",
+      "probability": 0.763
+    }
+  ]
 }
