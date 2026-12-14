@@ -1,21 +1,45 @@
 {
-  "date_et": "2026-12-13",
+  "date_et": "2026-12-14",
   "events": [
     {
-      "id": "e7d2881a1bd0c61f732933569147c0e1",
-      "home_team": "Brooklyn Nets",
-      "away_team": "Boston Celtics",
-      "commence_time": "2026-12-13T20:10:00Z",
-      "favorite": "Boston Celtics",
-      "probability": 0.746
+      "id": "f4d948ed327d7ce30cc713731b47fee0",
+      "home_team": "Detroit Pistons",
+      "away_team": "Brooklyn Nets",
+      "commence_time": "2026-12-15T00:10:00Z",
+      "favorite": "Detroit Pistons",
+      "probability": 0.7463
     },
     {
-      "id": "668bd6ef9185b18eeb7e2c05a9e32f55",
+      "id": "d046e964a12354295244efb4fedeff55",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "commence_time": "2026-12-15T00:40:00Z",
+      "favorite": "Boston Celtics",
+      "probability": 0.7174
+    },
+    {
+      "id": "c4840ea749393e514e5c22fa27b3ee75",
       "home_team": "Chicago Bulls",
-      "away_team": "Houston Rockets",
-      "commence_time": "2026-12-13T23:10:00Z",
-      "favorite": "Houston Rockets",
-      "probability": 0.7838
+      "away_team": "Miami Heat",
+      "commence_time": "2026-12-15T01:10:00Z",
+      "favorite": "Miami Heat",
+      "probability": 0.7325
+    },
+    {
+      "id": "c1a10c3775ac149135effcb2e95d48e8",
+      "home_team": "Dallas Mavericks",
+      "away_team": "Milwaukee Bucks",
+      "commence_time": "2026-12-15T01:10:00Z",
+      "favorite": "Dallas Mavericks",
+      "probability": 0.7139
+    },
+    {
+      "id": "d14b3874b13c4a8222d11b881936eb0f",
+      "home_team": "Los Angeles Lakers",
+      "away_team": "New Orleans Pelicans",
+      "commence_time": "2026-12-15T03:10:00Z",
+      "favorite": "Los Angeles Lakers",
+      "probability": 0.7109
     }
   ]
 }
