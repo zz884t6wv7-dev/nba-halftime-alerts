@@ -1,4 +1,29 @@
 {
-  "date_et": "2026-12-15",
-  "events": []
+  "date_et": "2026-12-16",
+  "events": [
+    {
+      "id": "049474ab261099ef149b8dd94d7668fa",
+      "home_team": "Boston Celtics",
+      "away_team": "Washington Wizards",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "favorite": "Boston Celtics",
+      "probability": 0.8249
+    },
+    {
+      "id": "17d31bfbbb6873458ab165e698b20714",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Sacramento Kings",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "favorite": "Oklahoma City Thunder",
+      "probability": 0.8496
+    },
+    {
+      "id": "7e166451c3b8a399a026860b1dd00ab6",
+      "home_team": "Houston Rockets",
+      "away_team": "Milwaukee Bucks",
+      "commence_time": "2026-12-17T01:40:00Z",
+      "favorite": "Houston Rockets",
+      "probability": 0.867
+    }
+  ]
 }
