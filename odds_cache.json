@@ -1,37 +1,4 @@
 {
-  "date_et": "2026-12-18",
-  "events": [
-    {
-      "id": "337a082604acb078e9485c194fca3c0f",
-      "home_team": "Miami Heat",
-      "away_team": "Los Angeles Clippers",
-      "commence_time": "2026-12-19T00:10:00Z",
-      "favorite": "Miami Heat",
-      "probability": 0.7877
-    },
-    {
-      "id": "f8d1f260b9ff6b176b16106428da0105",
-      "home_team": "Boston Celtics",
-      "away_team": "Utah Jazz",
-      "commence_time": "2026-12-19T00:40:00Z",
-      "favorite": "Boston Celtics",
-      "probability": 0.8307
-    },
-    {
-      "id": "29e4766ce10a58ce47c86c23243d6916",
-      "home_team": "San Antonio Spurs",
-      "away_team": "Chicago Bulls",
-      "commence_time": "2026-12-19T01:10:00Z",
-      "favorite": "San Antonio Spurs",
-      "probability": 0.8228
-    },
-    {
-      "id": "ec59d150632cfc9bad431464a3499e16",
-      "home_team": "New Orleans Pelicans",
-      "away_team": "Sacramento Kings",
-      "commence_time": "2026-12-19T01:10:00Z",
-      "favorite": "New Orleans Pelicans",
-      "probability": 0.7397
-    }
-  ]
+  "date_et": "2026-12-19",
+  "events": []
 }
