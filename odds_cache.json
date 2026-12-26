@@ -1,4 +1,13 @@
 {
-  "date_et": "2026-12-25",
-  "events": []
+  "date_et": "2026-12-26",
+  "events": [
+    {
+      "id": "ab2c8ee57af001c27ae4db05e15e3b00",
+      "home_team": "Los Angeles Clippers",
+      "away_team": "Memphis Grizzlies",
+      "commence_time": "2026-12-27T03:40:00Z",
+      "favorite": "Memphis Grizzlies",
+      "probability": 0.7423
+    }
+  ]
 }
